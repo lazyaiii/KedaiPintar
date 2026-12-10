@@ -1,0 +1,12 @@
+config.txt
+{API_URL=https://api.ilmu.ai/v1/chat/completions
+API_KEY=sk-a3471645f45d4d992cfa05976de59b429ccf372bfba6169c
+MODEL=ilmu-glm-5.3-flash}
+ai_log.txt
+out/
+bin/
+build/
+*.class
+.idea/
+*.iml
+nbproject/private/

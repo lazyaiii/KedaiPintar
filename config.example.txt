@@ -1,0 +1,6 @@
+# Copy this file to config.txt and fill in your own key.
+# config.txt is in .gitignore - NEVER commit the real key.
+# Any OpenAI-style chat completions API works (ILMU, Z.ai GLM, OpenAI...).
+API_URL=https://api.ilmu.ai/v1/chat/completions
+API_KEY=PASTE_YOUR_KEY_HERE
+MODEL=ilmu-glm-5.3-flash
