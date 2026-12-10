@@ -1,0 +1,2 @@
+OWNER,owner,owner123,Kak Ani
+CASHIER,ali,ali123,Ali

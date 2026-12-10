@@ -1,0 +1,14 @@
+E001,2026-11-27,Rent,Stall rent December,300.00
+E002,2026-11-29,Supplies,Restock Kuih Lapis and Kuih Koci,38.00
+E003,2026-11-30,Supplies,Restock Gula Pasir and Kicap Manis,42.50
+E004,2026-11-30,Transport,Petrol for stock pickup,25.00
+E005,2026-11-30,Supplies,Restock drinks and snacks,32.00
+E006,2026-12-01,Salary,Part-time helper allowance,120.00
+E007,2026-12-03,Utilities,Monthly electricity and water bill,115.00
+E008,2026-12-04,Transport,Fuel for restock trip,30.00
+E009,2026-12-04,Supplies,Restock Nasi Lemak and Santan,88.00
+E010,2026-12-05,Supplies,Restock Teh Tarik and Kerepek,94.00
+E011,2026-12-05,Supplies,Restock Tauhu and Daun Pandan,62.00
+E012,2026-12-06,Supplies,Weekend food and kuih restock,118.00
+E013,2026-12-09,Salary,Part-time helper allowance,120.00
+E014,2026-12-10,Other,Stall cleaning supplies,18.50

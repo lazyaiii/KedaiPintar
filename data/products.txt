@@ -1,0 +1,15 @@
+PER,P001,Kuih Lapis,Food,0.80,1.50,6,10,2026-12-11
+PKG,P002,Teh Tarik 3-in-1 Pack,Drinks,8.00,12.90,5,6
+PKG,P003,Kerepek Pisang Packet,Snacks,2.20,3.50,19,5
+PER,P004,Fresh Santan,Groceries,2.60,3.50,25,10,2026-12-13
+PER,P005,Kuih Koci,Food,1.80,3.00,14,8,2026-12-11
+PER,P006,Nasi Lemak Ayam,Food,3.20,5.50,24,10,2026-12-10
+PKG,P007,Mineral Water 500ml,Drinks,0.60,1.20,36,12
+PER,P008,Telur Gred B 10 biji,Groceries,3.80,4.90,12,5,2026-12-14
+PER,P009,Tauhu,Groceries,1.60,2.40,20,6,2026-12-13
+PKG,P010,Gula Pasir 1kg,Groceries,2.65,2.95,18,8
+PER,P011,Daun Pandan,Groceries,0.70,1.50,20,8,2026-12-14
+PKG,P012,Tisu Kotak,Other,1.80,3.00,15,5
+PKG,P013,Mamee Monster Noodle,Snacks,0.70,1.30,22,10
+PKG,P014,Kicap Manis Botol 345ml,Groceries,3.50,4.80,10,4
+PKG,P015,Plastik Sampah,Other,2.40,3.80,11,4
